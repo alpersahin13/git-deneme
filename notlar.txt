@@ -4,3 +4,4 @@ Branchten gelen satir
 
 Bilgisayardan eklenen satir
 Odev 2 icin git denemesi
+Bu satir odev2-branch icinde eklendi
