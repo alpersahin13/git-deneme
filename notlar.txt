@@ -3,3 +3,4 @@ Branchten gelen satir
 
 
 Bilgisayardan eklenen satir
+Odev 2 icin git denemesi
